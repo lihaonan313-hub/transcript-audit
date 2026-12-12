@@ -1,0 +1,278 @@
+Helios Robotics — Customer Feedback
+Date: 2026-03-27
+Attendees: Maya Chen (CEO), Sofia Rossi (Head of Operations), Priya Nair (CFO), Daniel Okafor (CTO), Tom Becker (Head of Sales), Lucas Meyer (Head of Product)
+Agenda: the analytics dashboard; updates; decisions; next steps.
+
+[00:01:30] Maya Chen: Let us keep this short and decide today if we can. Pilot site Gdansk reported 41 successful runs out of 332 attempts this week, and the failures cluster around the partner integration.
+
+[00:02:06] Lucas Meyer: I would rather ship a smaller slice and learn from it. Support volume on field service coverage is down 72 percent week over week, though two enterprise accounts escalated.
+
+[00:03:06] Lucas Meyer: The cost per unit for the demo environment moved 45 percent after the last component revision.
+
+[00:04:05] Daniel Okafor: Training completion for the Atlas navigation stack is at 10 percent across field staff, up from last month.
+
+[00:05:40] Sofia Rossi: We need an owner and a date for this, otherwise it drifts. QA found 95 regressions in the last build; none are release-blocking, but the pattern worries me.
+
+[00:07:01] Tom Becker: Let me walk through the trade-off as I see it. We burned roughly 88 engineer-days on the mobile companion app, which is above plan but the root cause is now understood.
+
+[00:08:35] Sofia Rossi: The cost per unit for warehouse pilot feedback moved 87 percent after the last component revision.
+
+[00:09:32] Priya Nair: Let me walk through the trade-off as I see it. Let me walk through the trade-off as I see it. QA found 76 regressions in the last build; none are release-blocking, but the pattern worries me.
+
+[00:10:30] Sofia Rossi: I want to make sure we are aligned before the next milestone. Pilot site Gdansk reported 8 successful runs out of 231 attempts this week, and the failures cluster around sensor calibration drift.
+
+[00:11:05] Tom Becker: Usage of the Atlas navigation stack grew 94 percent month over month, driven mostly by the two largest warehouse customers.
+
+[00:12:37] Tom Becker: That is exactly the kind of thing that bites us later. We burned roughly 36 engineer-days on warehouse pilot feedback, which is above plan but the root cause is now understood.
+
+[00:13:25] Maya Chen: Telemetry shows documentation debt accounts for about 54 percent of fleet downtime in the pilot.
+
+[00:14:05] Priya Nair: Usage of the new onboarding flow grew 44 percent month over month, driven mostly by the two largest warehouse customers.
+
+[00:15:25] Priya Nair: Telemetry shows procurement lead times accounts for about 49 percent of fleet downtime in the pilot.
+
+[00:16:39] Daniel Okafor: We interviewed 26 operators about documentation debt; the top request was clearer status signalling.
+
+[00:17:16] Lucas Meyer: We need an owner and a date for this, otherwise it drifts. I would rather ship a smaller slice and learn from it. QA found 73 regressions in the last build; none are release-blocking, but the pattern worries me.
+
+[00:18:50] Tom Becker: Support volume on warehouse pilot feedback is down 16 percent week over week, though two enterprise accounts escalated.
+
+[00:20:17] Lucas Meyer: The data is noisy, but the trend is consistent across sites. Telemetry shows battery swap logistics accounts for about 22 percent of fleet downtime in the pilot.
+
+[00:21:19] Sofia Rossi: The data is noisy, but the trend is consistent across sites. The team flagged a couple of edge cases worth discussing. Training completion for the firmware update cadence is at 9 percent across field staff, up from last month.
+
+[00:22:03] Tom Becker: The team flagged a couple of edge cases worth discussing. Usage of the new onboarding flow grew 83 percent month over month, driven mostly by the two largest warehouse customers.
+
+[00:22:47] Lucas Meyer: We interviewed 26 operators about the mobile companion app; the top request was clearer status signalling.
+
+[00:23:35] Maya Chen: I want to make sure we are aligned before the next milestone. Usage of fleet telemetry costs grew 74 percent month over month, driven mostly by the two largest warehouse customers.
+
+[00:24:58] Daniel Okafor: The cost per unit for the new onboarding flow moved 35 percent after the last component revision.
+
+[00:26:18] Lucas Meyer: QA found 16 regressions in the last build; none are release-blocking, but the pattern worries me.
+
+[00:27:12] Tom Becker: The data is noisy, but the trend is consistent across sites. That matches what we heard from the field team yesterday. We burned roughly 53 engineer-days on the partner integration, which is above plan but the root cause is now understood.
+
+[00:28:27] Tom Becker: I would rather ship a smaller slice and learn from it. The team flagged a couple of edge cases worth discussing. Telemetry shows documentation debt accounts for about 85 percent of fleet downtime in the pilot.
+
+[00:29:34] Daniel Okafor: Support volume on the mobile companion app is down 5 percent week over week, though two enterprise accounts escalated.
+
+[00:30:51] Tom Becker: Let us keep this short and decide today if we can. That is exactly the kind of thing that bites us later. The cost per unit for the new onboarding flow moved 11 percent after the last component revision.
+
+[00:31:27] Tom Becker: Nothing blocking, but there is a risk we should name explicitly. Support volume on support ticket backlog is down 4 percent week over week, though two enterprise accounts escalated.
+
+[00:32:17] Maya Chen: Training completion for customer training sessions is at 22 percent across field staff, up from last month.
+
+[00:33:34] Lucas Meyer: The data is noisy, but the trend is consistent across sites. We burned roughly 15 engineer-days on field service coverage, which is above plan but the root cause is now understood.
+
+[00:34:15] Tom Becker: Telemetry shows procurement lead times accounts for about 38 percent of fleet downtime in the pilot.
+
+[00:35:09] Sofia Rossi: That matches what we heard from the field team yesterday. We need an owner and a date for this, otherwise it drifts. We interviewed 16 operators about support ticket backlog; the top request was clearer status signalling.
+
+[00:36:32] Lucas Meyer: We saw this pattern again in the pilot sites this week. Training completion for the mobile companion app is at 85 percent across field staff, up from last month.
+
+[00:37:18] Tom Becker: Pilot site Leipzig reported 92 successful runs out of 273 attempts this week, and the failures cluster around fleet telemetry costs.
+
+[00:38:15] Maya Chen: We interviewed 71 operators about warehouse pilot feedback; the top request was clearer status signalling.
+
+[00:38:55] Priya Nair: That matches what we heard from the field team yesterday. That matches what we heard from the field team yesterday. Support volume on procurement lead times is down 81 percent week over week, though two enterprise accounts escalated.
+
+[00:40:18] Lucas Meyer: We saw this pattern again in the pilot sites this week. We burned roughly 5 engineer-days on fleet telemetry costs, which is above plan but the root cause is now understood.
+
+[00:41:41] Daniel Okafor: I want to make sure we are aligned before the next milestone. Training completion for support ticket backlog is at 68 percent across field staff, up from last month.
+
+[00:43:12] Daniel Okafor: The data is noisy, but the trend is consistent across sites. Telemetry shows the partner integration accounts for about 41 percent of fleet downtime in the pilot.
+
+[00:44:12] Tom Becker: I will follow up in the doc after this call. The team flagged a couple of edge cases worth discussing. Training completion for warehouse pilot feedback is at 35 percent across field staff, up from last month.
+
+[00:45:14] Sofia Rossi: There is a dependency here that is easy to miss. The data is noisy, but the trend is consistent across sites. Telemetry shows documentation debt accounts for about 9 percent of fleet downtime in the pilot.
+
+[00:46:24] Sofia Rossi: QA found 64 regressions in the last build; none are release-blocking, but the pattern worries me.
+
+[00:47:57] Priya Nair: QA found 55 regressions in the last build; none are release-blocking, but the pattern worries me.
+
+[00:49:00] Daniel Okafor: We are back on CloudForge. The DataNest migration hit latency problems, so CloudForge is our vendor again.
+
+[00:50:06] Tom Becker: Let me share the latest numbers before we dive in. The cost per unit for the partner integration moved 41 percent after the last component revision.
+
+[00:50:41] Maya Chen: I want to make sure we are aligned before the next milestone. QA found 61 regressions in the last build; none are release-blocking, but the pattern worries me.
+
+[00:52:04] Tom Becker: We burned roughly 19 engineer-days on support ticket backlog, which is above plan but the root cause is now understood.
+
+[00:53:18] Sofia Rossi: Support volume on procurement lead times is down 24 percent week over week, though two enterprise accounts escalated.
+
+[00:54:38] Priya Nair: There is a dependency here that is easy to miss. That matches what we heard from the field team yesterday. Training completion for field service coverage is at 57 percent across field staff, up from last month.
+
+[00:56:03] Priya Nair: I would rather ship a smaller slice and learn from it. Support volume on customer training sessions is down 22 percent week over week, though two enterprise accounts escalated.
+
+[00:57:22] Maya Chen: Nothing blocking, but there is a risk we should name explicitly. That matches what we heard from the field team yesterday. QA found 64 regressions in the last build; none are release-blocking, but the pattern worries me.
+
+[00:58:24] Daniel Okafor: I would rather ship a smaller slice and learn from it. Support volume on the demo environment is down 40 percent week over week, though two enterprise accounts escalated.
+
+[00:59:36] Priya Nair: There is a dependency here that is easy to miss. QA found 67 regressions in the last build; none are release-blocking, but the pattern worries me.
+
+[01:00:30] Maya Chen: Nothing blocking, but there is a risk we should name explicitly. Training completion for support ticket backlog is at 16 percent across field staff, up from last month.
+
+[01:01:37] Maya Chen: The cost per unit for warehouse pilot feedback moved 65 percent after the last component revision.
+
+[01:02:18] Maya Chen: That matches what we heard from the field team yesterday. Nothing blocking, but there is a risk we should name explicitly. Support volume on customer training sessions is down 64 percent week over week, though two enterprise accounts escalated.
+
+[01:02:58] Tom Becker: We interviewed 80 operators about warehouse pilot feedback; the top request was clearer status signalling.
+
+[01:03:57] Sofia Rossi: That matches what we heard from the field team yesterday. QA found 21 regressions in the last build; none are release-blocking, but the pattern worries me.
+
+[01:04:55] Sofia Rossi: Support volume on customer training sessions is down 14 percent week over week, though two enterprise accounts escalated.
+
+[01:05:57] Priya Nair: We burned roughly 72 engineer-days on fleet telemetry costs, which is above plan but the root cause is now understood.
+
+[01:06:57] Maya Chen: Training completion for the partner integration is at 84 percent across field staff, up from last month.
+
+[01:08:16] Maya Chen: Support volume on the demo environment is down 76 percent week over week, though two enterprise accounts escalated.
+
+[01:09:17] Sofia Rossi: Office update: we renewed the second floor lease for another year and we are moving to four days in office.
+
+[01:09:59] Lucas Meyer: Let me walk through the trade-off as I see it. The vendor quoted 17 weeks lead time for the next batch, so procurement wants a decision by Friday.
+
+[01:11:17] Tom Becker: The cost per unit for fleet telemetry costs moved 72 percent after the last component revision.
+
+[01:12:43] Daniel Okafor: We should sanity-check the assumption behind that estimate. The cost per unit for the firmware update cadence moved 62 percent after the last component revision.
+
+[01:14:04] Priya Nair: That matches what we heard from the field team yesterday. Usage of battery swap logistics grew 88 percent month over month, driven mostly by the two largest warehouse customers.
+
+[01:15:22] Daniel Okafor: The cost per unit for warehouse pilot feedback moved 35 percent after the last component revision.
+
+[01:16:01] Daniel Okafor: That matches what we heard from the field team yesterday. The vendor quoted 52 weeks lead time for the next batch, so procurement wants a decision by Friday.
+
+[01:16:52] Priya Nair: That matches what we heard from the field team yesterday. Support volume on field service coverage is down 29 percent week over week, though two enterprise accounts escalated.
+
+[01:17:39] Daniel Okafor: QA found 68 regressions in the last build; none are release-blocking, but the pattern worries me.
+
+[01:19:08] Daniel Okafor: Training completion for documentation debt is at 11 percent across field staff, up from last month.
+
+[01:20:15] Maya Chen: Training completion for the new onboarding flow is at 9 percent across field staff, up from last month.
+
+[01:21:50] Priya Nair: We should sanity-check the assumption behind that estimate. Usage of customer training sessions grew 43 percent month over month, driven mostly by the two largest warehouse customers.
+
+[01:23:04] Daniel Okafor: We need an owner and a date for this, otherwise it drifts. Let me share the latest numbers before we dive in. We interviewed 71 operators about battery swap logistics; the top request was clearer status signalling.
+
+[01:24:37] Priya Nair: I will follow up in the doc after this call. That matches what we heard from the field team yesterday. We burned roughly 78 engineer-days on the mobile companion app, which is above plan but the root cause is now understood.
+
+[01:26:02] Priya Nair: I want to make sure we are aligned before the next milestone. We interviewed 46 operators about field service coverage; the top request was clearer status signalling.
+
+[01:26:47] Tom Becker: We interviewed 11 operators about the new onboarding flow; the top request was clearer status signalling.
+
+[01:28:09] Maya Chen: We burned roughly 57 engineer-days on warehouse pilot feedback, which is above plan but the root cause is now understood.
+
+[01:28:51] Daniel Okafor: Let us keep this short and decide today if we can. Let me walk through the trade-off as I see it. Telemetry shows the demo environment accounts for about 45 percent of fleet downtime in the pilot.
+
+[01:30:20] Daniel Okafor: We interviewed 8 operators about the mobile companion app; the top request was clearer status signalling.
+
+[01:31:02] Lucas Meyer: We need an owner and a date for this, otherwise it drifts. That matches what we heard from the field team yesterday. Support volume on the partner integration is down 75 percent week over week, though two enterprise accounts escalated.
+
+[01:31:42] Tom Becker: Let us keep this short and decide today if we can. The data is noisy, but the trend is consistent across sites. QA found 49 regressions in the last build; none are release-blocking, but the pattern worries me.
+
+[01:32:27] Tom Becker: Training completion for support ticket backlog is at 56 percent across field staff, up from last month.
+
+[01:33:02] Priya Nair: Pilot site Austin reported 32 successful runs out of 347 attempts this week, and the failures cluster around fleet telemetry costs.
+
+[01:33:51] Tom Becker: The cost per unit for sensor calibration drift moved 70 percent after the last component revision.
+
+[01:35:10] Maya Chen: The data is noisy, but the trend is consistent across sites. Training completion for sensor calibration drift is at 29 percent across field staff, up from last month.
+
+[01:36:18] Maya Chen: We burned roughly 59 engineer-days on the analytics dashboard, which is above plan but the root cause is now understood.
+
+[01:37:47] Priya Nair: Usage of the firmware update cadence grew 94 percent month over month, driven mostly by the two largest warehouse customers.
+
+[01:39:14] Sofia Rossi: We saw this pattern again in the pilot sites this week. Support volume on the mobile companion app is down 78 percent week over week, though two enterprise accounts escalated.
+
+[01:40:01] Maya Chen: Telemetry shows support ticket backlog accounts for about 14 percent of fleet downtime in the pilot.
+
+[01:41:05] Priya Nair: Let me share the latest numbers before we dive in. Pilot site Turin reported 81 successful runs out of 357 attempts this week, and the failures cluster around the demo environment.
+
+[01:42:12] Daniel Okafor: I will follow up in the doc after this call. The vendor quoted 77 weeks lead time for the next batch, so procurement wants a decision by Friday.
+
+[01:43:40] Maya Chen: We need an owner and a date for this, otherwise it drifts. Usage of the analytics dashboard grew 9 percent month over month, driven mostly by the two largest warehouse customers.
+
+[01:44:40] Tom Becker: The vendor quoted 89 weeks lead time for the next batch, so procurement wants a decision by Friday.
+
+[01:45:53] Sofia Rossi: We burned roughly 96 engineer-days on the partner integration, which is above plan but the root cause is now understood.
+
+[01:46:46] Lucas Meyer: I want to make sure we are aligned before the next milestone. Usage of the mobile companion app grew 13 percent month over month, driven mostly by the two largest warehouse customers.
+
+[01:48:06] Priya Nair: We burned roughly 19 engineer-days on fleet telemetry costs, which is above plan but the root cause is now understood.
+
+[01:49:14] Daniel Okafor: I want to make sure we are aligned before the next milestone. We should sanity-check the assumption behind that estimate. Support volume on field service coverage is down 42 percent week over week, though two enterprise accounts escalated.
+
+[01:50:20] Lucas Meyer: We burned roughly 57 engineer-days on fleet telemetry costs, which is above plan but the root cause is now understood.
+
+[01:51:40] Tom Becker: The vendor quoted 15 weeks lead time for the next batch, so procurement wants a decision by Friday.
+
+[01:52:24] Lucas Meyer: There is a dependency here that is easy to miss. We saw this pattern again in the pilot sites this week. QA found 34 regressions in the last build; none are release-blocking, but the pattern worries me.
+
+[01:53:38] Sofia Rossi: Usage of the demo environment grew 69 percent month over month, driven mostly by the two largest warehouse customers.
+
+[01:54:16] Priya Nair: We interviewed 53 operators about the analytics dashboard; the top request was clearer status signalling.
+
+[01:55:26] Sofia Rossi: We should sanity-check the assumption behind that estimate. QA found 28 regressions in the last build; none are release-blocking, but the pattern worries me.
+
+[01:56:19] Daniel Okafor: We burned roughly 44 engineer-days on battery swap logistics, which is above plan but the root cause is now understood.
+
+[01:57:24] Lucas Meyer: Usage of the mobile companion app grew 69 percent month over month, driven mostly by the two largest warehouse customers.
+
+[01:58:08] Lucas Meyer: Let me share the latest numbers before we dive in. Nothing blocking, but there is a risk we should name explicitly. Training completion for the new onboarding flow is at 12 percent across field staff, up from last month.
+
+[01:59:21] Lucas Meyer: We saw this pattern again in the pilot sites this week. We interviewed 26 operators about the partner integration; the top request was clearer status signalling.
+
+[01:59:59] Daniel Okafor: Customers keep asking about this, so let us get ahead of it. QA found 47 regressions in the last build; none are release-blocking, but the pattern worries me.
+
+[02:00:40] Tom Becker: Pilot site Gdansk reported 13 successful runs out of 385 attempts this week, and the failures cluster around battery swap logistics.
+
+[02:01:46] Daniel Okafor: We should sanity-check the assumption behind that estimate. QA found 74 regressions in the last build; none are release-blocking, but the pattern worries me.
+
+[02:02:46] Maya Chen: Pilot site Lyon reported 71 successful runs out of 263 attempts this week, and the failures cluster around the new onboarding flow.
+
+[02:03:41] Daniel Okafor: Training completion for documentation debt is at 83 percent across field staff, up from last month.
+
+[02:04:25] Sofia Rossi: We should sanity-check the assumption behind that estimate. We should sanity-check the assumption behind that estimate. Usage of procurement lead times grew 66 percent month over month, driven mostly by the two largest warehouse customers.
+
+[02:05:37] Priya Nair: Training completion for sensor calibration drift is at 63 percent across field staff, up from last month.
+
+[02:07:12] Sofia Rossi: We burned roughly 2 engineer-days on fleet telemetry costs, which is above plan but the root cause is now understood.
+
+[02:08:10] Lucas Meyer: The cost per unit for the partner integration moved 69 percent after the last component revision.
+
+[02:08:48] Lucas Meyer: Telemetry shows field service coverage accounts for about 19 percent of fleet downtime in the pilot.
+
+[02:10:05] Priya Nair: That matches what we heard from the field team yesterday. Training completion for warehouse pilot feedback is at 68 percent across field staff, up from last month.
+
+[02:11:24] Daniel Okafor: We need an owner and a date for this, otherwise it drifts. We interviewed 28 operators about the Atlas navigation stack; the top request was clearer status signalling.
+
+[02:12:09] Tom Becker: The data is noisy, but the trend is consistent across sites. The cost per unit for the analytics dashboard moved 53 percent after the last component revision.
+
+[02:13:21] Priya Nair: The vendor quoted 48 weeks lead time for the next batch, so procurement wants a decision by Friday.
+
+[02:14:39] Tom Becker: Support volume on fleet telemetry costs is down 23 percent week over week, though two enterprise accounts escalated.
+
+[02:15:22] Sofia Rossi: Let me share the latest numbers before we dive in. There is a dependency here that is easy to miss. We burned roughly 91 engineer-days on the partner integration, which is above plan but the root cause is now understood.
+
+[02:16:46] Lucas Meyer: There is a dependency here that is easy to miss. The vendor quoted 96 weeks lead time for the next batch, so procurement wants a decision by Friday.
+
+[02:18:14] Lucas Meyer: The vendor quoted 74 weeks lead time for the next batch, so procurement wants a decision by Friday.
+
+[02:19:15] Maya Chen: Training completion for the firmware update cadence is at 89 percent across field staff, up from last month.
+
+[02:20:40] Tom Becker: We interviewed 60 operators about the analytics dashboard; the top request was clearer status signalling.
+
+[02:21:22] Maya Chen: Telemetry shows the demo environment accounts for about 46 percent of fleet downtime in the pilot.
+
+[02:22:48] Lucas Meyer: Training completion for the demo environment is at 71 percent across field staff, up from last month.
+
+[02:23:36] Priya Nair: Let me walk through the trade-off as I see it. Usage of support ticket backlog grew 74 percent month over month, driven mostly by the two largest warehouse customers.
+
+[02:24:25] Tom Becker: I would rather ship a smaller slice and learn from it. The cost per unit for field service coverage moved 80 percent after the last component revision.
+
+[02:25:49] Maya Chen: The vendor quoted 12 weeks lead time for the next batch, so procurement wants a decision by Friday.
+
+[02:26:28] Priya Nair: We interviewed 13 operators about the analytics dashboard; the top request was clearer status signalling.
+
+[02:27:28] Maya Chen: Thanks everyone. Action items are in the doc; see you next time.
