@@ -26,9 +26,10 @@ number against every other number.
 
 Savant's 4M-token context changes the architecture: **the whole corpus is the
 prompt**. One request, the model reads everything in chronological order and
-reasons across all of it. Our demo corpus is 60 transcripts / ~370k tokens;
-the same code path scales to roughly 600+ transcripts (~3.7M tokens) with no
-indexing pipeline, no vector DB, and no retrieval misses. At Savant's pricing
+reasons across all of it. Our demo corpus is 60 transcripts / ~370k tokens,
+and we have since run the same code path at 300 transcripts / 1.73M prompt
+tokens in one request (see "Scale test" below) with no indexing pipeline, no
+vector DB, and no retrieval misses. At Savant's pricing
 ($0.10 / 1M input tokens), auditing a year of company meetings costs cents.
 
 This is exactly the judging criterion: *does the project depend on Savant
@@ -69,6 +70,7 @@ labelled — not API output).
 
 ```bash
 # 1. See the assembled one-request prompt size, no API key needed
+#    (demo_data/ ships in this repo; no generation step required)
 python3 transcript_audit.py demo_data --dry-run
 
 # 2. Real audit (get a key at https://console.subq.ai)
@@ -77,12 +79,33 @@ python3 transcript_audit.py demo_data --out-dir output
 # → output/report.md  (human-readable, cited)
 # → output/report.json (structured: timeline / contradictions / decisions)
 
-# 3. Regenerate the synthetic corpus (deterministic, fixed seed)
+# 3. Optional: regenerate the synthetic corpus (deterministic, fixed seed)
 python3 generate_demo_data.py
 
 # 4. Audit your own transcripts (any folder of .txt/.md with timestamps)
 python3 transcript_audit.py /path/to/your/transcripts --out-dir output
 ```
+
+## Scale test: 300 transcripts, 1.73M tokens, one request
+
+On 2026-12-12 we scaled the demo corpus to **300 transcripts**
+(7,365,030 characters) by setting `N_MEETINGS = 300` in
+`generate_demo_data.py`, and audited it in **one Savant request**:
+
+- **Prompt tokens: 1,734,647** (API-reported usage; ~43% of the 4M window),
+  completion 30,889 tokens (20,883 reasoning), finish reason `stop`.
+- **All 7 planted contradiction threads found**: Atlas budget, Atlas launch
+  date, cloud vendor, robot pricing, churn metric, hiring headcount, and
+  office/remote policy — plus 34 timeline events and 7 decision traces.
+- Every citation in the report was verified programmatically against the
+  corpus files (105/105 quotes found verbatim).
+- Full report: [`output_scale300/report.md`](output_scale300/report.md).
+
+Honest scope note: the 7 planted story arcs live in the first ~56 meetings
+(Jan–Jun 2026); the remaining ~244 transcripts are routine filler extending
+to 2028. So this is a needle-in-a-haystack result — the same findings survive
+being buried in 5× more text — not a claim that all 300 files carry new plot.
+The model itself flagged exactly that in its corpus summary.
 
 ## Use cases
 
